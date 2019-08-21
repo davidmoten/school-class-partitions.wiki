@@ -1,4 +1,4 @@
-#Partitioning a school year into classes 
+# Partitioning a school year into classes 
 When splitting a school year into classes we seek to:
 * keep friends together where possible
 * maintain an even gender split
