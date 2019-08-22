@@ -19,7 +19,9 @@ Suppose that every student identifies k friends in order of preference. Order al
 
 Assign teachers T1, T2, .., Tm to the classes C1, C2, .., Cm
 
-Randomize the students with the same *friend scores* then choose the first m students from the sorted list. Then for each remaining student on the list add the student to the class that maximizes for the class the metric below.
+Randomize the students with the same *friend scores* then choose the first m students from the sorted list. Then for each remaining student on the list add the student to the class that maximizes the metric below.
+
+&sigma; &sigma;
 
 
 
