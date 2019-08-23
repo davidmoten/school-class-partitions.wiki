@@ -12,6 +12,7 @@ The first thing to point out is that inspecting all possible combinations of cla
 Suppose we have 100 students and we want to split them into 4 classes of 25 students. The total number of combinations is 100! / ( 4! 25!<sup>4</sup>) = 7 x 10<sup>55</sup>. Not enough time left in the life of the universe to enumerate those possibilities I'm afraid!
 
 # Algorithm Approaches
+A good discussion of this problem is at https://www.computer.org/csdl/journal/lt/2010/03/tlt2010030178/13rRUyY2917.
 
 Let's try this heuristic. 
 
